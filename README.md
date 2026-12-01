@@ -18,14 +18,14 @@ End-to-end ETL pipeline transforming raw CSV files into a star schema data wareh
 
 # Lessons
 
-The [Lessons/](./Lessons/) folder is numbered in the recommended study and revision order:
+The [Lessons/](./Lessons/) folder is numbered in the recommended study and revision order. Every lesson starts with a beginner-friendly notes block explaining its concepts in plain language:
 
 | # | Lesson | Topics |
 |---|--------|--------|
-| 01 | [Data_Modelling](./Lessons/01_Data_Modelling.sql) | Fact & dimension tables, `information_schema` |
-| 02 | [Data_Types](./Lessons/02_Data_Types.sql) | Inspecting column data types |
-| 03 | [Joins](./Lessons/03_Joins.sql) | `LEFT JOIN` fact & dim tables |
-| 04 | [Order_Execution](./Lessons/04_Order_Execution.sql) | Logical query execution: `WHERE` → `GROUP BY` → `HAVING` → `ORDER BY` |
+| 01 | [Data_Modelling](./Lessons/01_Data_Modelling.sql) | Fact & dimension tables, OLTP vs OLAP operations, star/snowflake/galaxy schemas, ETL vs ELT |
+| 02 | [Data_Types](./Lessons/02_Data_Types.sql) | Type families, `typeof`, casting & `TRY_CAST` |
+| 03 | [Joins](./Lessons/03_Joins.sql) | Inner, left, right, full outer, self, non-equi & multi-table joins |
+| 04 | [Order_Execution](./Lessons/04_Order_Execution.sql) | Execution-order flowchart: `WHERE` → `GROUP BY` → `HAVING` → `ORDER BY` |
 | 05 | [DDL_DML_Pt1](./Lessons/05_DDL_DML_Pt1.sql) | `CREATE` database/schema/table, `INSERT`, `UPDATE`, `ALTER` |
 | 06 | [DDL_DML_Pt2](./Lessons/06_DDL_DML_Pt2.sql) | `CREATE TABLE AS`, views |
 | 07 | [Case_Expressions](./Lessons/07_Case_Expressions.sql) | Conditional logic with `CASE` |
