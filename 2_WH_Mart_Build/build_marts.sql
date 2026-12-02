@@ -5,3 +5,6 @@
 
 -- Step 2: Load the data from CSV files into the data warehouse tables
 .read 02_load_schema_dw.sql
+
+-- Step 3: Mart - Create flat mart table (denormalized data warehouse)
+.read 03_create_flat_mart.sql
