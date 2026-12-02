@@ -11,3 +11,9 @@
 
 -- Step 4: Mart - Create the skills mart tables
 .read 04_create_skills_mart.sql
+
+-- Step 5: Mart - Create the priority mart (dimension + snapshot tables)
+.read 05_create_priority_mart.sql
+
+-- Step 6: Mart - Update the priority mart
+.read 06_update_priority_mart.sql
