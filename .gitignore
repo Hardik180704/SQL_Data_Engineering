@@ -1,0 +1,6 @@
+# Ignore DuckDB files
+*.duckdb
+
+# OS / editor junk
+.DS_Store
+.vscode/
